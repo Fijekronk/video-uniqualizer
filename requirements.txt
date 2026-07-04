@@ -1,0 +1,34 @@
+# Telegram Bot
+python-telegram-bot>=21.0
+pyrogram>=2.0.0
+TgCrypto>=1.2.0
+
+# Обработка видео
+opencv-python>=4.8.0
+numpy>=1.24.0
+scenedetect>=0.6.0
+
+# Утилиты
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+mutagen>=1.47.0
+aiofiles>=23.0.0
+aiohttp>=3.9.0
+
+# Загрузка видео с YouTube
+yt-dlp>=2024.1.0
+
+# Google Cloud Platform
+google-cloud-storage>=2.14.0
+google-cloud-aiplatform>=1.40.0
+google-cloud-firestore>=2.14.0
+vertexai>=1.40.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# AI
+faster-whisper>=0.10.0  # v3.2: Основная библиотека для транскрибации (3-4x быстрее openai-whisper)
+# openai-whisper>=20231117  # Fallback (используется если faster-whisper не установлен)
+elevenlabs>=1.0.0  # Озвучка TTS
+requests>=2.31.0

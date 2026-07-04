@@ -1,0 +1,81 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+
+# Папки с видео
+in_videos/
+downloaded_videos/
+out_scenes/
+temp_audio/
+temp_processed/
+temp_screenshots/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Временные файлы
+*.tmp
+*.log
+*.cache
+
+# IDE
+.vscode/
+.idea/
+.claude/settings.local.json
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Пользовательские настройки
+youtube_links.txt
+
+# API Keys and Environment
+.env
+
+# GCP credentials and sensitive data
+credentials.json
+*.json.key
+service-account*.json
+
+# Output files (large data)
+embeddings_output.json
+vector_search_data.json
+vector_search_data.jsonl
+vector_search_config.json
+search_results.json
+video_analysis.json
+audio_plan.json
+final_unique_video.mp4
+concat_list.txt
+concat_list_temp.txt
+
+# Bot outputs
+bot_outputs/
+temp_youtube_input/
+
+# Backup files
+*.backup
+*.backup2
+
+# Test videos
+final.mp4
+result.mp4
+
+# User settings
+user_settings.json
+
+# Full .claude folder
+.claude/
+
+# Windows artifacts
+nul

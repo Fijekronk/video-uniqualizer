@@ -1,0 +1,57 @@
+# Qdrant + CLIP Dependencies (Local, No GCP)
+# Установка: pip install -r requirements_qdrant.txt
+
+# ==== Qdrant Vector Database ====
+qdrant-client==1.7.0
+
+# ==== CLIP Model (Text & Image Embeddings) ====
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+
+# ==== Video Processing ====
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# ==== Progress Bars ====
+tqdm>=4.65.0
+
+# ==== Existing Dependencies (Keep) ====
+# YouTube Download
+yt-dlp>=2023.7.6
+
+# Audio Processing
+mutagen>=1.47.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Telegram Bot
+aiogram>=3.0.0
+pyrogram>=2.0.0
+
+openai-whisper>=2026.1.23
+
+# ==== Optional: GPU Acceleration ====
+# Для NVIDIA GPU (Windows/Linux):
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
+# Для Mac M1/M2:
+# pip install torch torchvision
+
+# ==== Notes ====
+# 1. Qdrant запускается в Docker:
+#    docker run -p 6333:6333 -v $(pwd)/qdrant_storage:/qdrant/storage qdrant/qdrant
+#
+# 2. CLIP модель скачается автоматически (~600MB) при первом запуске
+#
+# 3. Для ускорения на GPU установите PyTorch с CUDA
+#
+# 4. Больше НЕ нужны:
+#    - google-cloud-aiplatform
+#    - google-cloud-firestore  
+#    - google-cloud-storage (если убрали Gemini)
+#    - vertexai

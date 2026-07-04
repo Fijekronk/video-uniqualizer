@@ -1,0 +1,10 @@
+{
+  "index_resource_name": "projects/787334824606/locations/us-central1/indexes/1004348896391987200",
+  "index_id": "1004348896391987200",
+  "endpoint_resource_name": "projects/787334824606/locations/us-central1/indexEndpoints/9015065160926101504",
+  "endpoint_id": "9015065160926101504",
+  "deployed_index_id": "video_scenes_deployed",
+  "project_id": "uniquevideo-482119",
+  "region": "us-central1",
+  "is_deployed": true
+}
